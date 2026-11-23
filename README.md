@@ -1,5 +1,11 @@
 # ComfyUI PromptStyler
 
+> [!IMPORTANT]
+> **This repository is archived.** Development continues in
+> [ComfyUI-PromptStyler-Next](https://github.com/NidAll/ComfyUI-PromptStyler-Next),
+> which adds model-aware styling, V3 nodes, and a much larger style library.
+> Existing installs keep working; new features and fixes land only in Next.
+
 PromptStyler is a custom ComfyUI node pack for applying curated style templates to a positive prompt and returning `CONDITIONING` for KSampler.
 
 This release intentionally splits the runtime surface into a stable default node and an opt-in advanced node.
